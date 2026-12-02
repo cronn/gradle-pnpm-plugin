@@ -2,4 +2,4 @@
 "gradle-pnpm-plugin": major
 ---
 
-First stable release
+Release first stable version 1.0.0
