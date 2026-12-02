@@ -48,7 +48,7 @@ class PnpmSetupFunctionalTest {
   @Test
   fun `bootstraps the configured pnpm version when the package json declares a range`() {
     val fixture = workspaceWithLocalRelease()
-    writeDevEngines(fixture.rootDirectory, "^11.0.0")
+    writeDevEngines(fixture.rootDirectory, "^12.0.0")
 
     val result = fixture.runner("pnpmSetup", "--debug").build()
 
@@ -58,7 +58,7 @@ class PnpmSetupFunctionalTest {
       )
       .isFile()
     assertThat(result.output)
-      .contains("its devEngines.packageManager declares the range ^11.0.0")
+      .contains("its devEngines.packageManager declares the range ^12.0.0")
       .contains("bootstraps pnpm ${PNPM_VERSION} from pnpm.version")
   }
 
@@ -358,7 +358,7 @@ class PnpmSetupFunctionalTest {
   companion object {
 
     /** A pnpm version declared in `package.json`, distinct from the one the fixture configures. */
-    const val DECLARED_VERSION: String = "11.24.0"
+    const val DECLARED_VERSION: String = "12.21.0"
 
     /** Resolves an unrelated artifact-only dependency, to prove the build still can. */
     val RESOLVE_OTHER: String =
