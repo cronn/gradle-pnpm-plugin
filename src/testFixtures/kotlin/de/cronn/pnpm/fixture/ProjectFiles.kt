@@ -8,7 +8,7 @@ object ProjectFiles {
   const val PLUGIN_ID: String = "de.cronn.gradle-pnpm-plugin"
 
   /** The pnpm version the tests configure, distinct from the default version of the plugin. */
-  const val PNPM_VERSION: String = "11.23.0"
+  const val PNPM_VERSION: String = "12.22.0"
 
   /** Writes a `package.json` into [directory] that marks it as a private workspace root. */
   fun writeRootPackageJson(directory: File) {
